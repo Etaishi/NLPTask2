@@ -1,0 +1,8 @@
+{
+  "n": 20,
+  "mean_english_tokens": 20.6,
+  "mean_turkish_reference_tokens": 29.15,
+  "mean_turkish_hypothesis_tokens": 31.05,
+  "turkish_reference_to_english_token_ratio": 1.4150485436893203,
+  "turkish_reference_to_english_word_ratio": 0.8224852071005918
+}

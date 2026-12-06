@@ -1,0 +1,38 @@
+{
+  "0.1": {
+    "against_human_reference": {
+      "bleu": 13.698417784536524,
+      "chrf": 52.67982375166823,
+      "meteor": 0.39811108906798487
+    },
+    "against_t0.7_model_output_as_reference": {
+      "bleu": 38.34666394625146,
+      "chrf": 66.51232173369618,
+      "meteor": 0.6488532478482526
+    }
+  },
+  "0.7": {
+    "against_human_reference": {
+      "bleu": 11.488812804628424,
+      "chrf": 50.06079541240241,
+      "meteor": 0.3742524342380935
+    },
+    "against_t0.7_model_output_as_reference": {
+      "bleu": 100.00000000000004,
+      "chrf": 100.0,
+      "meteor": 0.9994044015179055
+    }
+  },
+  "1.2": {
+    "against_human_reference": {
+      "bleu": 9.343161816267182,
+      "chrf": 48.17345094032844,
+      "meteor": 0.34697841709643207
+    },
+    "against_t0.7_model_output_as_reference": {
+      "bleu": 23.711074513159858,
+      "chrf": 56.08358083801731,
+      "meteor": 0.5111927960676034
+    }
+  }
+}

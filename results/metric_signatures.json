@@ -1,0 +1,16 @@
+{
+  "sacrebleu_version": "2.6.0",
+  "nltk_version": "3.10.4",
+  "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+  "chrf_signature": "chrF2|nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+  "meteor": {
+    "implementation": "nltk.translate.meteor_score.meteor_score",
+    "aggregation": "corpus METEOR = standard mean of sentence-level METEOR scores",
+    "alpha": 0.9,
+    "beta": 3.0,
+    "gamma": 0.5,
+    "preprocess": "lowercase (NLTK default)",
+    "wordnet": "English WordNet 3.0 + English Porter stemmer (NLTK default)",
+    "level": "corpus (macro-average)"
+  }
+}

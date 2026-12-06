@@ -1,0 +1,173 @@
+{
+  "n": 20,
+  "zero_shot": {
+    "bleu": 14.749402035347323,
+    "bleu_precisions": [
+      41.69184290030211,
+      18.64951768488746,
+      10.309278350515465,
+      5.904059040590406
+    ],
+    "bleu_bp": 1.0,
+    "bleu_sys_len": 331,
+    "bleu_ref_len": 307,
+    "chrf": 50.73634941084054,
+    "meteor": 0.3938193048902303
+  },
+  "few_shot": {
+    "bleu": 16.34727768237384,
+    "bleu_precisions": [
+      43.78698224852071,
+      19.49685534591195,
+      11.073825503355705,
+      7.553956834532374
+    ],
+    "bleu_bp": 1.0,
+    "bleu_sys_len": 338,
+    "bleu_ref_len": 307,
+    "chrf": 53.53206307072688,
+    "meteor": 0.414607240845122
+  },
+  "examples": [
+    {
+      "id": 0,
+      "source": "Lamb grew up in the area.",
+      "reference": "Lamb bu bölgede büyümüştü.",
+      "zero_shot": "Kuzgun, bölgede büyüdü.",
+      "few_shot": "Lamb, bölgede büyüdü."
+    },
+    {
+      "id": 1,
+      "source": "And these numbers hold up in early states.",
+      "reference": "Ve bu sayılar erken evrelerde yüksekte seyrediyor.",
+      "zero_shot": "Ve bu rakamlar erken dönem devletlerde de geçerliliğini korumaktadır.",
+      "few_shot": "Bu sayılar erken dönemlerde de geçerliliğini koruyor."
+    },
+    {
+      "id": 2,
+      "source": "The next closest in enthusiasm?",
+      "reference": "Coşkuya en yakın diğer kişi?",
+      "zero_shot": "Bir sonraki en yakın tutku ne?",
+      "few_shot": "Sıcaklıktaki en yakın olan diğerleri kim?"
+    },
+    {
+      "id": 3,
+      "source": "Even if Republicans rallied around another candidate, Trump still beats almost everyone.",
+      "reference": "Cumhuriyetçiler başka bir aday etrafında toplansalar bile Trump hâlâ neredeyse herkesi yeniyor.",
+      "zero_shot": "Demokratlar başka bir aday etrafında toplansalar bile,Trump neredeyse herkesi yenerdi.",
+      "few_shot": "Aşırı sağcıların başka bir aday etrafında toplanmasa bile, Trump neredeyse herkesi yener."
+    },
+    {
+      "id": 4,
+      "source": "A new CBS/NYT poll out on Tuesday shows that just more than half of voters who support Trump say they have locked in their votes.",
+      "reference": "Salı günü yayınlanmış olan yeni bir CBS/NYT anketi, Trump'u destekleyen seçmenlerin yarısından fazlasının oylarını kilitlediklerini söylediklerini gösteriyor.",
+      "zero_shot": "Çarşamba günü yayımlanan yeni bir CBS/ NYT anketine göre, Trump'u destekleyen seçmenlerin sadece biraz daha fazla kısmının oy verdiklerini belirledikleri görülmektedir.",
+      "few_shot": "Çarşamba günü yayımlanan yeni bir CBS/ NYT anketi, Trump'u destekleyen oy verenlerin sadece yarısından biraz fazlasının oylarını kesinleştirdiklerini gösteriyor."
+    },
+    {
+      "id": 5,
+      "source": "Have you got a story to tell or is there something you think we should follow up?",
+      "reference": "Anlatacak bir hikayeniz veya takip etmemiz gerektiğini düşündüğünüz bir şey mi var?",
+      "zero_shot": "Bir hikayeniz anlatmak ister misiniz yoksa üzerine takip edilmesi gereken bir konu var mı?",
+      "few_shot": "Bir hikaye anlatmanız var mı yoksa takip etmemiz gereken bir konu var mı?"
+    },
+    {
+      "id": 6,
+      "source": "In some cases your text, as well as your images, may be used on BBC output.",
+      "reference": "Bazı durumlarda mesajınız ve gönderdiğiniz görseller BBC yayınlarında kullanılabilir.",
+      "zero_shot": "Bazı durumlarda metniniz ve görsellerinizde de BBC yayınlarında kullanılabilir.",
+      "few_shot": "Bazı durumlarda metniniz ve görsellerinizde de kullanılması mümkün olan içerikler BBC yayınlarında yer alabilir."
+    },
+    {
+      "id": 7,
+      "source": "More than five months before the start of the primary contests, most Democratic voters say it is too early to say that their minds are made up about which candidate they will support.",
+      "reference": "Ana yarışların başlamasından önceki beş aydan uzun sürede, çoğu Demokrat seçmen hangi adayı destekleyeceklerine karar vermek için henüz çok erken olduğunu söylüyordu.",
+      "zero_shot": "Birincil seçimlerin başlamasından beş aydan fazla önce Demokrat seçmenlerin çoğu, hangi adayı destekleyeceklerini kesin olarak belirlediklerine dair bir şey söylemenin henüz çok erken olduğunu belirtiyorlar.",
+      "few_shot": "Birincil seçimlerin başlamasından beş aydan fazla önce çoğu Demokrat seçmen, zihinlerini hangi adayın destekleyecekleri konusunda kesinleştirdiklerini söylemek için henüz çok erken olduğunu belirtiyorlar."
+    },
+    {
+      "id": 8,
+      "source": "About half of Democratic primary voters nationwide say they would enthusiastically support Clinton if she became the party's nominee.",
+      "reference": "Ulusal düzeyde demokrat seçmenlerin yaklaşık yarısı partinin adayı olması halinde tutkuyla Clinton'ı destekleyeceklerini belirtiyor.",
+      "zero_shot": "Ülkede Demokratik Parti'nin ön seçimlerine katılan seçmenin yaklaşık yarısı,Clinton'ın partinin adayı olması halinde onu sıcak bir şekilde desteklemeyi söylemektedirler.",
+      "few_shot": "Ülkedeki Demokratik ön seçim seçmenlerinin yaklaşık yarısının, Clinton'ın parti adayı olması durumunda onu coşkulu bir şekilde destekleyeceklerini söyledikleri belirtildi."
+    },
+    {
+      "id": 9,
+      "source": "Sixty-two percent of registered voters don't think of her as honest and trustworthy.",
+      "reference": "Kayıtlı seçmenlerin yüzde altmış ikisi onu dürüst ve güvenilir bulmuyor.",
+      "zero_shot": "Kayıtlı seçmenlerin %62'si onu dürüst ve güvenilir biri olarak görmüyor.",
+      "few_shot": "Kayıtli seçmenlerin %62'si onu dürüst ve güvenilir biri olarak görmüyor."
+    },
+    {
+      "id": 10,
+      "source": "More see Sanders as honest than not, but like Carson, many don't have an opinion of him.",
+      "reference": "Daha fazlası Sanders'ı çoğu zaman dürüst buluyor ama Carson'da olduğu gibi çoğu onun hakkında bir fikre sahip değil.",
+      "zero_shot": "Sanders'in dürüst olduğuna inananlar, inanmayanlardan fazladır; ancak Carson gibi birçok kişi hakkında bir fikre sahip değillerdir.",
+      "few_shot": "Sanders'i daha dürüst görüyorlar gibi olsa da, birçok insan kendisi hakkında bir fikre sahip değil; bu durum ise Carson için de geçerli."
+    },
+    {
+      "id": 11,
+      "source": "Baruch College banned the fraternity and the national fraternity revoked its affiliation with the local chapter.",
+      "reference": "Baruch College kardeşliği yasakladı ve ulusal kardeşlik de bu yerel birimle ilişkisini sona erdirdi.",
+      "zero_shot": "Baruch Koleji kardeşlik birliğini yasakladı ve ulusal kardeşlik örgütü yerel şubesiyle bağlılığını feshetti.",
+      "few_shot": "Baruch Koleji kardeşlik birliğini yasakladı ve ulusal kardeşlik örgütü yerel şube ile olan bağı sonlandırdı."
+    },
+    {
+      "id": 12,
+      "source": "According to Deutsche Bank, in the 118 rate hikes since 1950, only twice has nominal year over year GDP been below 4.5 percent.",
+      "reference": "Deutsche Bank'a göre, 1950'den bu yana gerçekleşen 118 faiz oranı artırımında, nominal yıldan yıla gayri safi yurtiçi hasıla yalnızca iki defa yüzde 4,5'in altına düştü.",
+      "zero_shot": "Deutsche Bank'a göre, 1950'den beri uygulanan 118 faiz artışı sırasında reel yılın aynı dönemiyle karşılaştırılan brüt içsel çarpım (GDP) sadece iki kez %4,5'in altında kalmıştır.",
+      "few_shot": "Deutsche Bank'a göre, 1950'den beri uygulanan 118 faiz artırımında nominal yıllık İİP'nin sadece iki kez %4,5'in altında olduğu görülmüştür."
+    },
+    {
+      "id": 13,
+      "source": "While many strategists and economists believe the FOMC could approve a hike at this meeting, futures trading indicates just a 25 percent probability.",
+      "reference": "Çoğu strateji uzmanı ile ekonomist FOMC'nin bu toplantıda bir artışı onaylayabileceğine inanıyor olsa da, vadeli ticaret sadece yüzde 25 olasılığa işaret ediyor.",
+      "zero_shot": "Çoğu stratejist ve ekonomistin Fed'in bu toplantıda faiz artırımı onaylayabileceğine inandığı bilinmesine rağmen, vadeli işlemler ticareti sadece %20 olasılık göstermektedir.",
+      "few_shot": "Çoğu stratejist ve ekonomistin bu toplantıda FOMC'nin bir artışa onay vereceğine inandığıne rağmen, vadeli işlemler ticareti sadece %25 olasılık göstermektedir."
+    },
+    {
+      "id": 14,
+      "source": "Broadly speaking, companies that do the majority of their business in the U.S. will win as interest rates rise and local products become more attractive.",
+      "reference": "Geniş açıdan bakıldığında, işlerinin çoğunu ABD'de yapan şirketler, faiz oranları artıp yerel ürünler daha cazip olacağından kazanacaklar.",
+      "zero_shot": "Genel hatlarıyla konuşulduğunda, işlerinin çoğunu ABD'de yürüten şirketler faizlerin yükseldiği ve yerel ürünlerin daha çekici hale geldiği ortamdan kazanç sağlayacaktır.",
+      "few_shot": "Genel olarak, işlerinin çoğunu ABD'de yapan şirketler, faiz oranlarının yükseldiği ve yerli ürünlerin daha cazip hale geldiği bir ortamda kazanacaktır."
+    },
+    {
+      "id": 15,
+      "source": "He also took aim at the BBC Music Awards, launched last December.",
+      "reference": "Bunun yanı sıra ilki geçtiğimiz Aralık'ta düzenlenen BBC Müzik Ödülleri'ni de hedef gösterdi.",
+      "zero_shot": "O aynı zamanda geçen yılın Aralık ayında düzenlenen BBC Müzik Ödülleri'ne de eleştiri yöneltti.",
+      "few_shot": "O aynı zamanda geçen yılın Aralık ayında düzenlenen BBC Müzik Ödülleri'ne de eleştiri yöneltti."
+    },
+    {
+      "id": 16,
+      "source": "And it's commitment to live music and music making is actually second to none.",
+      "reference": "Ve bu da canlı müziğe olan bağlılıktır ve müzik yapmak başka hiçbir şeyle kıyas edilemez.",
+      "zero_shot": "Ve canlı müzik yapma ve müzik üretme konusundaki taahhüdü aslında rakipsizdir.",
+      "few_shot": "Ve canlı müze ile müzik yapma konusunda olan taahhütümüz aslında eşsizdir."
+    },
+    {
+      "id": 17,
+      "source": "\"And also, Radio 3's commitment to finding new music and commissioning new works I think is also really important,\" he said.",
+      "reference": "Ayrıca Radyo 3'ün yeni müzikler keşfetme ve çalışmaları tanıtma çabasının da çok önemli olduğunu düşünüyorum diye konuştu.",
+      "zero_shot": "Radio'nun yeni müzikler keşfetme ve yeni yapıtlar sipariş etmeye olan taahhüdünün de gerçekten önemli olduğunu düşünüyorum,\" dedi.",
+      "few_shot": "Ve ayrıca Radyo 3'ün yeni müzik keşfetme ve yeni eserler sipariş etmeye olan taahhüdünün de çok önemli olduğunu düşünüyorum,\" dedi."
+    },
+    {
+      "id": 18,
+      "source": "Among the dead was father-of-four Qasim Akram, from Bolton, Greater Manchester, who was on his first pilgrimage when the crane crashed down.",
+      "reference": "Ölüler arasında vinç düştüğünde ilk haccında olan Manchester'ın Bolton bölgesinden dört çocuk babası Kasım Akram da vardı.",
+      "zero_shot": "Bolton ilinin Büyük Manchester bölgesinden dört çocuğu olan baba Kâsım Ekrem'in de öldüğü bildirildi; vinç çöktüğünde hac yolculuğuna刚 çıkıyordu.",
+      "few_shot": "Dördü çocuklu ve Bolten (Greater Manchester)'li Kasım Ekrem'in de aralarında bulunduğu ölüler arasında; kranın çöküşünde ilk hac yolculuğunda bulunan olan vardı."
+    },
+    {
+      "id": 19,
+      "source": "Police asked the caller his name, but he didn't give it.",
+      "reference": "Polis arayana adını sorduysa da o adını belirtmedi.",
+      "zero_shot": "Polis arayan kişinin adını sordu ancak o bunu belirtmedi.",
+      "few_shot": "Polis arayan kişinin adını sordu ancak o bunu belirtmedi."
+    }
+  ]
+}

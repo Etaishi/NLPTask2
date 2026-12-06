@@ -1,0 +1,116 @@
+{
+  "n_sentences": 5,
+  "n_generations": 15,
+  "sentences_with_repeated_string": 1,
+  "mean_distinct_hypotheses_per_sentence": 2.6,
+  "pairwise_exact_match_rate": 0.2,
+  "mean_pairwise_bleu": 32.319631079805475,
+  "mean_pairwise_chrf": 57.43541007287449,
+  "details": [
+    {
+      "id": 0,
+      "pair": "0-1",
+      "pair_bleu": 50.81327481546149,
+      "pair_chrf": 68.08067964027717,
+      "same_string": false
+    },
+    {
+      "id": 0,
+      "pair": "0-2",
+      "pair_bleu": 8.116697886877475,
+      "pair_chrf": 11.47711206324944,
+      "same_string": false
+    },
+    {
+      "id": 0,
+      "pair": "1-2",
+      "pair_bleu": 10.682175159905848,
+      "pair_chrf": 13.317051034099558,
+      "same_string": false
+    },
+    {
+      "id": 10,
+      "pair": "0-1",
+      "pair_bleu": 6.7602298845717375,
+      "pair_chrf": 50.63975626540365,
+      "same_string": false
+    },
+    {
+      "id": 10,
+      "pair": "0-2",
+      "pair_bleu": 29.52818889864951,
+      "pair_chrf": 64.84111094830024,
+      "same_string": false
+    },
+    {
+      "id": 10,
+      "pair": "1-2",
+      "pair_bleu": 17.42921800512336,
+      "pair_chrf": 54.60191496357236,
+      "same_string": false
+    },
+    {
+      "id": 20,
+      "pair": "0-1",
+      "pair_bleu": 2.0372775155902842,
+      "pair_chrf": 36.41635070306204,
+      "same_string": false
+    },
+    {
+      "id": 20,
+      "pair": "0-2",
+      "pair_bleu": 6.922849276040233,
+      "pair_chrf": 37.223691177799445,
+      "same_string": false
+    },
+    {
+      "id": 20,
+      "pair": "1-2",
+      "pair_bleu": 6.389596656576849,
+      "pair_chrf": 36.249914106001974,
+      "same_string": false
+    },
+    {
+      "id": 30,
+      "pair": "0-1",
+      "pair_bleu": 100.00000000000004,
+      "pair_chrf": 100.0,
+      "same_string": true
+    },
+    {
+      "id": 30,
+      "pair": "0-2",
+      "pair_bleu": 100.00000000000004,
+      "pair_chrf": 100.0,
+      "same_string": true
+    },
+    {
+      "id": 30,
+      "pair": "1-2",
+      "pair_bleu": 100.00000000000004,
+      "pair_chrf": 100.0,
+      "same_string": true
+    },
+    {
+      "id": 40,
+      "pair": "0-1",
+      "pair_bleu": 11.611085910626638,
+      "pair_chrf": 62.96793443300523,
+      "same_string": false
+    },
+    {
+      "id": 40,
+      "pair": "0-2",
+      "pair_bleu": 9.348212997468277,
+      "pair_chrf": 60.71422163140969,
+      "same_string": false
+    },
+    {
+      "id": 40,
+      "pair": "1-2",
+      "pair_bleu": 25.15565919019027,
+      "pair_chrf": 65.0014141269366,
+      "same_string": false
+    }
+  ]
+}

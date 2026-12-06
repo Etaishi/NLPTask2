@@ -1,0 +1,43 @@
+{
+  "n_pairs": 100,
+  "english_words_per_sentence": 19.22,
+  "turkish_reference_words_per_sentence": 14.64,
+  "turkish_reference_to_english_word_ratio": 0.761706555671176,
+  "english_chars_per_sentence": 111.24,
+  "turkish_reference_chars_per_sentence": 110.83,
+  "turkish_reference_to_english_char_ratio": 0.9963142754404891,
+  "english_type_token_ratio": 0.5473465140478668,
+  "turkish_reference_type_token_ratio": 0.7971311475409836,
+  "per_temperature": {
+    "0.1": {
+      "mean_hypothesis_words": 15.3,
+      "mean_reference_words": 14.64,
+      "mean_hypothesis_chars": 118.57,
+      "mean_reference_chars": 110.83,
+      "hypothesis_to_reference_word_ratio": 1.0450819672131149,
+      "mean_sentence_bleu": 14.418451492016992,
+      "mean_sentence_chrf": 51.71902558193675,
+      "mean_sentence_meteor": 0.3981110890679848
+    },
+    "0.7": {
+      "mean_hypothesis_words": 15.51,
+      "mean_reference_words": 14.64,
+      "mean_hypothesis_chars": 120.36,
+      "mean_reference_chars": 110.83,
+      "hypothesis_to_reference_word_ratio": 1.0594262295081966,
+      "mean_sentence_bleu": 13.519773349847865,
+      "mean_sentence_chrf": 50.19487323648563,
+      "mean_sentence_meteor": 0.37425243423809357
+    },
+    "1.2": {
+      "mean_hypothesis_words": 16.13,
+      "mean_reference_words": 14.64,
+      "mean_hypothesis_chars": 124.8,
+      "mean_reference_chars": 110.83,
+      "hypothesis_to_reference_word_ratio": 1.101775956284153,
+      "mean_sentence_bleu": 11.552620542201032,
+      "mean_sentence_chrf": 47.56723173136532,
+      "mean_sentence_meteor": 0.3469784170964321
+    }
+  }
+}

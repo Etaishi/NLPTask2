@@ -1,0 +1,87 @@
+{
+  "created_utc": "2026-12-06T19:40:54.498690+00:00",
+  "task": "English -> Turkish translation with a local Ollama model; BLEU/METEOR/chrF vs temperature",
+  "dataset": {
+    "name": "WMT16 English-Turkish news translation test set",
+    "source": "sacrebleu.download_test_set('wmt16', 'en-tr')",
+    "total_sentences": 3000,
+    "sample_size": 100,
+    "sample_seed": 42,
+    "sampling": "random.Random(42).sample(range(3000), 100), sorted by original index",
+    "references_per_sentence": 1
+  },
+  "model": {
+    "name": "qwen3.5:9b",
+    "quantization": "Q4_K_M",
+    "ollama_version": "ollama version is 0.40.19",
+    "ollama_show": "Model\n    architecture        qwen35             \n    parameters          9.0B               \n    context length      262144             \n    embedding length    4096               \n    quantization        Q4_K_M             \n    requires            0.30.0             \n    renderer            qwen3.5            \n    parser              qwen3.5            \n    template source     renderer_parser    \n\n  Capabilities\n    completion     \n    vision         \n    tools          \n    thinking       \n        levels     false, true    \n        default    true           \n\n  Projector\n    architecture        clip       \n    parameters          456.01M    \n    embedding length    1152       \n    dimensions          4096       \n\n  Parameters\n    top_k               20      \n    top_p               0.95    \n    presence_penalty    1.5     \n    temperature         1       \n\n  License\n    Apache License               \n    Version 2.0, January 2004    \n    ...",
+    "thinking": false
+  },
+  "generation": {
+    "api": "POST http://localhost:11434/api/chat (stream=false)",
+    "temperatures": [
+      0.1,
+      0.7,
+      1.2
+    ],
+    "fixed_options": {
+      "seed": 42,
+      "num_ctx": 2048,
+      "num_predict": 256,
+      "top_p": 0.9,
+      "top_k": 40,
+      "repeat_penalty": 1.1,
+      "presence_penalty": 1.5,
+      "frequency_penalty": 0.0
+    },
+    "one_sentence_per_request": true,
+    "prompt": {
+      "system": "You are a professional English-to-Turkish translator. Translate the user's English sentence into fluent, natural Turkish. Preserve the meaning exactly. Output only the Turkish translation, with no explanations, notes, or quotation marks.",
+      "user": "<English source sentence>"
+    }
+  },
+  "metrics": {
+    "bleu": {
+      "library": "sacrebleu 2.6.0",
+      "tokenizer": "13a",
+      "smoothing": "exp",
+      "case": "mixed",
+      "effective_order": false,
+      "level": "corpus"
+    },
+    "chrf": {
+      "library": "sacrebleu 2.6.0",
+      "char_order": 6,
+      "word_order": 0,
+      "beta": 2,
+      "level": "corpus"
+    },
+    "meteor": {
+      "library": "NLTK 3.10.4",
+      "aggregation": "corpus METEOR = standard mean of sentence-level METEOR scores",
+      "level": "corpus (macro-average)",
+      "alpha": 0.9,
+      "beta": 3.0,
+      "gamma": 0.5,
+      "note": "METEOR is defined per sentence; the corpus score is the standard average. NLTK's implementation uses English WordNet and a Porter stemmer; this is a limitation for Turkish."
+    },
+    "bootstrap": {
+      "rounds": 1000,
+      "confidence": "95% percentile interval",
+      "unit": "sentence"
+    }
+  },
+  "environment": {
+    "python": "3.11.8 (tags/v3.11.8:db85d51, Feb  6 2024, 22:03:32) [MSC v.1937 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "packages": {
+      "sacrebleu": "2.6.0",
+      "nltk": "3.10.4",
+      "numpy": "2.4.6",
+      "pandas": "3.1.1",
+      "matplotlib": "3.11.2",
+      "requests": "2.34.2",
+      "reportlab": "5.1.3"
+    }
+  }
+}

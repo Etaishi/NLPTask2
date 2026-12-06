@@ -1,0 +1,11 @@
+sacrebleu==2.6.0
+nltk==3.10.4
+pandas>=2.0
+matplotlib>=3.7
+requests>=2.31
+tqdm>=4.65
+reportlab>=4.0
+nbformat>=5.9
+nbconvert>=7.0
+jupyter_client>=8.0
+ipykernel>=6.0
